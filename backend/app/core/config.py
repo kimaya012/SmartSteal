@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     # PostgreSQL / TimescaleDB
     # ------------------------------------------------------------------
     DATABASE_URL: str = Field(
-        default="postgresql+asyncpg://pricepulse:pricepulse@db:5432/pricepulse"
+        default="postgresql+asyncpg://smartsteal:smartsteal@db:5432/smartsteal"
     )
 
     # ------------------------------------------------------------------
