@@ -1,0 +1,43 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+**/.venv/
+venv/
+
+# Environment variables
+.env
+*.env
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+dist/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# IntelliJ
+.idea/
+
+# macOS
+.DS_Store
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Logs
+*.log

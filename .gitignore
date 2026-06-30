@@ -1,0 +1,26 @@
+# Python
+**/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+*.env
+
+# Node
+node_modules/
+dist/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Logs
+*.log
