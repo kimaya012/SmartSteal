@@ -3,13 +3,13 @@
 services:
   db:
     image: timescale/timescaledb:latest-pg16
-    container_name: bargain_babu_db
+    container_name: smartsteal_db
     restart: unless-stopped
 
     environment:
-      POSTGRES_USER: bargain_babu
-      POSTGRES_PASSWORD: bargain_babu
-      POSTGRES_DB: bargain_babu
+      POSTGRES_USER: smartsteal
+      POSTGRES_PASSWORD: smartsteal
+      POSTGRES_DB: smartsteal
 
     ports:
       - "5433:5432"
@@ -18,14 +18,14 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U bargain_babu"]
+      test: ["CMD-SHELL", "pg_isready -U smartsteal"]
       interval: 10s
       timeout: 5s
       retries: 5
 
   redis:
     image: redis:7-alpine
-    container_name: bargain_babu_redis
+    container_name: smartsteal_redis
     restart: unless-stopped
 
     ports:
@@ -41,7 +41,7 @@ services:
     build:
       context: ./backend
 
-    container_name: bargain_babu_backend
+    container_name: smartsteal_backend
 
     depends_on:
       db:
